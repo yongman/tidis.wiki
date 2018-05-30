@@ -71,6 +71,7 @@
 1.  Let's start with one client concurrency
 
 * GET
+
 `redis-benchmark -p 7379 -t GET -r 100000000 -n 10000 -c 1`
 
 ```
@@ -85,6 +86,7 @@
 1773.05 requests per second
 ```
 * SET
+
 `redis-benchmark -p 7379 -t SET -r 100000000 -n 1000 -c 1`
 
 ```
@@ -251,3 +253,5 @@ Why? The biggest reason is every write would create a transaction, and the trans
 100.00% <= 50 milliseconds
 98183.60 requests per second
 ```
+
+This is a base benchmark for now, more scenarios bench data need be added.
